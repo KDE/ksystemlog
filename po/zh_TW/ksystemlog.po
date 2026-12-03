@@ -8,13 +8,13 @@
 # Frank Weng (a.k.a. Franklin) <franklin at goodhorse dot idv dot tw>, 2008, 2009.
 # Frank Weng (a.k.a. Franklin) <franklin@goodhorse.idv.tw>, 2009.
 # Jeff Huang <s8321414@gmail.com>, 2016, 2017.
-# SPDX-FileCopyrightText: 2022, 2023, 2024, 2025 Kisaragi Hiu <mail@kisaragi-hiu.com>
+# SPDX-FileCopyrightText: 2022-2026 Kisaragi Hiu <mail@kisaragi-hiu.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: ksystemlog\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-21 01:14+0000\n"
-"PO-Revision-Date: 2025-12-16 21:26+0900\n"
+"PO-Revision-Date: 2026-12-02 17:58+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
 "Language: zh_TW\n"
@@ -22,7 +22,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Lokalize 26.03.70\n"
+"X-Generator: Lokalize 27.03.70\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -99,13 +99,15 @@ msgid ""
 "The timestamp format used to parse syslog style log files (System, "
 "Authentication, Daemons, Cron, Postfix...)."
 msgstr ""
+"剖析 syslog 風格紀錄檔案時所用的時間戳格式（包含系統、認證、守護程式、Cron、"
+"Postfix 等等的紀錄）。"
 
 #. i18n: ectx: label, entry (SyslogCustomDateFormat), group (KSystemLogGeneral)
 #: src/config/ksystemlog.kcfg:79
 #, kde-format
 msgid ""
 "The QDateTime format string used when the syslog timestamp format is Custom."
-msgstr ""
+msgstr "當 syslog 時間戳格式為「自訂」時所使用的 QDateTime 格式字串。"
 
 #. i18n: ectx: label, entry (SambaPaths), group (KSystemLogGeneral)
 #: src/config/ksystemlog.kcfg:87
@@ -245,29 +247,28 @@ msgid "No Log Mode"
 msgstr "沒有紀錄模式"
 
 #: src/generalConfigurationWidget.cpp:64
-#, fuzzy, kde-format
-#| msgid "Authentication"
+#, kde-format
 msgctxt "Syslog timestamp format"
 msgid "Automatic detection"
-msgstr "認證"
+msgstr "自動偵測"
 
 #: src/generalConfigurationWidget.cpp:65
 #, kde-format
 msgctxt "Syslog timestamp format (example)"
 msgid "Traditional (%1)"
-msgstr ""
+msgstr "傳統 (%1)"
 
 #: src/generalConfigurationWidget.cpp:67
 #, kde-format
 msgctxt "Syslog timestamp format (example)"
 msgid "ISO 8601 / RFC 3339 (%1)"
-msgstr ""
+msgstr "ISO 8601 / RFC 3339 (%1)"
 
 #: src/generalConfigurationWidget.cpp:69
 #, kde-format
 msgctxt "Syslog timestamp format"
 msgid "Custom"
-msgstr ""
+msgstr "自訂"
 
 #: src/generalConfigurationWidget.cpp:95
 #, kde-format
@@ -433,13 +434,13 @@ msgstr "精確日期格式(&P)"
 #: src/generalConfigurationWidgetBase.ui:180
 #, kde-format
 msgid "Syslog Timestamp Format"
-msgstr ""
+msgstr "Syslog 時間戳格式"
 
 #. i18n: ectx: property (text), widget (QLabel, syslogDateFormatLabel)
 #: src/generalConfigurationWidgetBase.ui:186
 #, kde-format
 msgid "&Parse timestamps as:"
-msgstr ""
+msgstr "時間戳剖析方式(&P)："
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, syslogDateFormat)
 #: src/generalConfigurationWidgetBase.ui:196
@@ -447,7 +448,7 @@ msgstr ""
 msgid ""
 "The format of the timestamp at the beginning of each line of syslog style "
 "log files."
-msgstr ""
+msgstr "syslog 風格紀錄檔案每行開頭的時間戳的格式。"
 
 #. i18n: ectx: property (whatsThis), widget (QComboBox, syslogDateFormat)
 #: src/generalConfigurationWidgetBase.ui:199
@@ -460,12 +461,16 @@ msgid ""
 "versions) and falls back to the traditional format (such as <i>Oct  9 "
 "23:15:00</i>)."
 msgstr ""
+"選擇 syslog 風格紀錄檔案（包含系統、認證、守護程式、Cron、Postfix 等等的紀"
+"錄）每一行開頭所寫的時間戳的格式。<i>自動</i> 會自動偵測較新 rsyslog 版本預設"
+"使用的 ISO 8601 時間戳（像是 <i>2026-10-09T23:15:00.123456+09:00</i>），不符"
+"合的話則改為使用傳統格式（像是 <i>Oct  9 23:15:00</i>）。"
 
 #. i18n: ectx: property (text), widget (QLabel, syslogCustomDateFormatLabel)
 #: src/generalConfigurationWidgetBase.ui:206
 #, kde-format
 msgid "C&ustom format:"
-msgstr ""
+msgstr "自訂格式(&U)："
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, syslogCustomDateFormat)
 #: src/generalConfigurationWidgetBase.ui:216
@@ -474,6 +479,8 @@ msgid ""
 "A Qt date format string, for example <i>yyyy-MM-dd HH:mm:ss</i> or <i>dd/MMM/"
 "yyyy:HH:mm:ss</i>."
 msgstr ""
+"Qt 日期格式字串，像是 <i>yyyy-MM-dd HH:mm:ss</i> 或 <i>dd/MMM/yyyy:HH:mm:ss</"
+"i>。"
 
 #. i18n: ectx: property (whatsThis), widget (QLineEdit, syslogCustomDateFormat)
 #: src/generalConfigurationWidgetBase.ui:219
@@ -484,6 +491,9 @@ msgid ""
 "of as many space separated words as this format. If the format has no year, "
 "the current year is used."
 msgstr ""
+"選取 <i>自訂</i> 時所使用的格式，語法為 QDateTime 格式語法（yyyy、MM、MMM、"
+"dd、d、HH、mm、ss、zzz、t 等等）。時間戳由此格式下以空格分隔的單字所組成。如"
+"果格式沒有年份，則會使用今年的年份。"
 
 #. i18n: ectx: Menu (edit)
 #: src/ksystemlogui.rc:13
