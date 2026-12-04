@@ -3,13 +3,13 @@
 # This file is distributed under the same license as the PACKAGE package.
 # Youssef Chahibi <chahibi@gmail.com>, 2007.
 # Safa Alfulaij <safa1996alfulaij@gmail.com>, 2016.
-# SPDX-FileCopyrightText: 2021, 2022, 2024, 2025, 2026 Zayed Al-Saidi <zayed.alsaidi@gmail.com>
+# SPDX-FileCopyrightText: 2021-2022, 2024-2026 Zayed Al-Saidi <zayed.alsaidi@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: ksystemlog\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-21 01:14+0000\n"
-"PO-Revision-Date: 2026-06-25 11:58+0400\n"
+"PO-Revision-Date: 2026-12-03 14:38+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
-"X-Generator: Lokalize 23.08.5\n"
+"X-Generator: Lokalize 26.08.1\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -99,6 +99,8 @@ msgid ""
 "The timestamp format used to parse syslog style log files (System, "
 "Authentication, Daemons, Cron, Postfix...)."
 msgstr ""
+"صيغة الطابع الزمني المستخدمة لتحليل ملفات السجل بنمط syslog (النظام، "
+"الاستيثاق، الخدمات الخفية، Cron، Postfix...)."
 
 #. i18n: ectx: label, entry (SyslogCustomDateFormat), group (KSystemLogGeneral)
 #: src/config/ksystemlog.kcfg:79
@@ -106,6 +108,7 @@ msgstr ""
 msgid ""
 "The QDateTime format string used when the syslog timestamp format is Custom."
 msgstr ""
+"سلسلة صيغة QDateTime المستخدمة عندما تكون صيغة الطابع الزمني لـ syslog مخصصة."
 
 #. i18n: ectx: label, entry (SambaPaths), group (KSystemLogGeneral)
 #: src/config/ksystemlog.kcfg:87
@@ -245,29 +248,28 @@ msgid "No Log Mode"
 msgstr "لا وضع سجلّات"
 
 #: src/generalConfigurationWidget.cpp:64
-#, fuzzy, kde-format
-#| msgid "Authentication"
+#, kde-format
 msgctxt "Syslog timestamp format"
 msgid "Automatic detection"
-msgstr "الاستيثاق"
+msgstr "كشف آلي"
 
 #: src/generalConfigurationWidget.cpp:65
 #, kde-format
 msgctxt "Syslog timestamp format (example)"
 msgid "Traditional (%1)"
-msgstr ""
+msgstr "تقليدي (%1)"
 
 #: src/generalConfigurationWidget.cpp:67
 #, kde-format
 msgctxt "Syslog timestamp format (example)"
 msgid "ISO 8601 / RFC 3339 (%1)"
-msgstr ""
+msgstr "ISO 8601 / RFC 3339 (%1)"
 
 #: src/generalConfigurationWidget.cpp:69
 #, kde-format
 msgctxt "Syslog timestamp format"
 msgid "Custom"
-msgstr ""
+msgstr "مخصّص"
 
 #: src/generalConfigurationWidget.cpp:95
 #, kde-format
@@ -439,13 +441,13 @@ msgstr "نسق التّاريخ ال&دّقيق"
 #: src/generalConfigurationWidgetBase.ui:180
 #, kde-format
 msgid "Syslog Timestamp Format"
-msgstr ""
+msgstr "صيغة الطابع الزمني لـ syslog"
 
 #. i18n: ectx: property (text), widget (QLabel, syslogDateFormatLabel)
 #: src/generalConfigurationWidgetBase.ui:186
 #, kde-format
 msgid "&Parse timestamps as:"
-msgstr ""
+msgstr "&حلّل الطوابع الزمنية كـ:"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, syslogDateFormat)
 #: src/generalConfigurationWidgetBase.ui:196
@@ -453,7 +455,7 @@ msgstr ""
 msgid ""
 "The format of the timestamp at the beginning of each line of syslog style "
 "log files."
-msgstr ""
+msgstr "صيغة الطابع الزمني في بداية كل سطر من ملفات السجل بنمط syslog."
 
 #. i18n: ectx: property (whatsThis), widget (QComboBox, syslogDateFormat)
 #: src/generalConfigurationWidgetBase.ui:199
@@ -466,12 +468,17 @@ msgid ""
 "versions) and falls back to the traditional format (such as <i>Oct  9 "
 "23:15:00</i>)."
 msgstr ""
+"اختر صيغة الطابع الزمني المكتوب في بداية كل سطر من ملفات السجل بنمط syslog "
+"(النظام، الاستيثاق، الخدمات الخفية، Cron، Postfix...). يكتشف <i>الآلي</i> "
+"الطوابع الزمنية بصيغة ISO 8601 (مثل <i>2026-10-09T23:15:00.123456+09:00</i>، "
+"المبدئي في إصدارات rsyslog الحديثة) ويرجع إلى الصيغة التقليدية (مثل <i>Oct  "
+"9 23:15:00</i>)."
 
 #. i18n: ectx: property (text), widget (QLabel, syslogCustomDateFormatLabel)
 #: src/generalConfigurationWidgetBase.ui:206
 #, kde-format
 msgid "C&ustom format:"
-msgstr ""
+msgstr "صيغة م&خصصة:"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, syslogCustomDateFormat)
 #: src/generalConfigurationWidgetBase.ui:216
@@ -480,6 +487,8 @@ msgid ""
 "A Qt date format string, for example <i>yyyy-MM-dd HH:mm:ss</i> or <i>dd/MMM/"
 "yyyy:HH:mm:ss</i>."
 msgstr ""
+"سلسلة صيغة تاريخ Qt، مثل <i>yyyy-MM-dd HH:mm:ss</i> أو <i>dd/MMM/yyyy:HH:mm:"
+"ss</i>."
 
 #. i18n: ectx: property (whatsThis), widget (QLineEdit, syslogCustomDateFormat)
 #: src/generalConfigurationWidgetBase.ui:219
@@ -490,6 +499,10 @@ msgid ""
 "of as many space separated words as this format. If the format has no year, "
 "the current year is used."
 msgstr ""
+"الصيغة المستخدمة عند اختيار <i>مخصصة</i>، باستخدام صياغة QDateTime (yyyy, "
+"MM, MMM, dd, d, HH, mm, ss, zzz, t...). يتكون الطابع الزمني من عدد من "
+"الكلمات المفصولة بمسافات يساوي عدد عناصر هذه الصيغة. إذا لم تحتوِ الصيغة على "
+"سنة، تُستخدم السنة الحالية."
 
 #. i18n: ectx: Menu (edit)
 #: src/ksystemlogui.rc:13
