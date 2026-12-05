@@ -314,9 +314,9 @@ Hide menu entries and actions for modes with missing log files
 				</screenshot>
 
 				<para
->Seçils kriterlere ve yazılan diziye göre süzmek için süzgeç çubuğunu da kullanabilirsiniz. Süzgece bir şey yazmanız yeterlidir; liste, yalnızca süzgeç dizinizle eşleşen satırları görüntüleyecek biçimde kendiliğinden değiştirilecektir. Varsayılan olarak, süzgecin yanındaki birleşik giriş kutusu <guilabel
+>Seçili kriterlere ve yazılan dizgeye göre süzmek için süzgeç çubuğunu da kullanabilirsiniz. Süzgece bir şey yazmanız yeterlidir; liste, yalnızca süzgeç dizgenizle eşleşen satırları görüntüleyecek biçimde kendiliğinden değiştirilecektir. Varsayılan olarak, süzgecin yanındaki birleşik giriş kutusu <guilabel
 >Tümü</guilabel
-> seçeneğini seçer; bu, bir satırın yalnızca sütunlarından biri süzgeç dizisini içeriyorsa görüntüleneceği anlamına gelir. </para>
+> seçeneğini seçer; bu, bir satırın yalnızca sütunlarından biri süzgeç dizgesini içeriyorsa görüntüleneceği anlamına gelir. </para>
 
 				<para
 >Listenin yalnızca bu sütununu süzmek için başka bir alan seçebilirsiniz. Örneğin, <guilabel
