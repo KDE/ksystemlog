@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: kdeadmin-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-21 01:14+0000\n"
-"PO-Revision-Date: 2026-11-26 18:14+0300\n"
+"PO-Revision-Date: 2026-12-05 22:01+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -110,7 +110,7 @@ msgid ""
 "The QDateTime format string used when the syslog timestamp format is Custom."
 msgstr ""
 "Sistem günlüğü zaman damgası biçimi “Özel” iken kullanılan QDateTime biçim "
-"dizisi."
+"dizgesi."
 
 #. i18n: ectx: label, entry (SambaPaths), group (KSystemLogGeneral)
 #: src/config/ksystemlog.kcfg:87
@@ -504,7 +504,7 @@ msgid ""
 "A Qt date format string, for example <i>yyyy-MM-dd HH:mm:ss</i> or <i>dd/MMM/"
 "yyyy:HH:mm:ss</i>."
 msgstr ""
-"Bir Qt tarih biçimi dizisi; örneğin, <i>yyyy-MM-dd HH:mm:ss</i> veya <i>dd/"
+"Bir Qt tarih biçimi dizgesi; örneğin, <i>yyyy-MM-dd HH:mm:ss</i> veya <i>dd/"
 "MMM/yyyy:HH:mm:ss</i>."
 
 #. i18n: ectx: property (whatsThis), widget (QLineEdit, syslogCustomDateFormat)
@@ -2289,7 +2289,7 @@ msgstr "Bir Günlük Dosyası Seç"
 #, kde-format
 msgid "The two arrays size are different, skipping the reading of log files."
 msgstr ""
-"Dizilişlerin boyutları farklı olduğundan günlük kayıt dosyaları atlanıyor."
+"Dizilerin boyutları farklı olduğundan günlük kayıt dosyaları atlanıyor."
 
 #: src/modes/base/logLevelFileList.cpp:35
 #, kde-format
@@ -2314,7 +2314,7 @@ msgstr ""
 #, kde-format
 msgid ""
 "The two arrays size are different, skipping the reading of generic paths."
-msgstr "Dizilişlerin boyutları farklı olduğundan okunmadan atlanıyor."
+msgstr "Dizilerin boyutları farklı olduğundan okunmadan atlanıyor."
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, LogLevelSelectionDialogBase)
 #: src/modes/base/logLevelSelectionDialogBase.ui:14
