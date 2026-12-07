@@ -46,6 +46,7 @@ Keywords[sv]=log;loggfil;system meddelanden;systemlogg;kärnlogg;behörighetslog
 Keywords[tr]=günlük;günlük dosyası;sistem iletileri;sistem günlüğü;çekirdek günlüğü;kimlik doğrulama günlüğü;x.org günlüğü;journald günlüğü;hizmetler günlüğü;servisler günlüğü;olay görüntüleyici;olay günlüğü;hizmetler günlüğü;günce;
 Keywords[ug]=log;logfile;system messages;system log;kernel log;authentication log;X.org log;journald log;services logs;Event Viewer;eventvwr;eventlog;خاتىرە;خاتىرە ھۆججەت;سىستېما ئۇچۇرى;سىستېما خاتىرىسى;يادرو خاتىرىسى;دەلىللەش خاتىرىسى;مۇلازىمەت خاتىرىسى;خاتىرىسى;پائالىيەت كۆرگۈچ;پائالىيەت خاتىرىسى;
 Keywords[uk]=log;logfile;system messages;system log;kernel log;authentication log;X.org log;journald log;services logs;Event Viewer;eventvwr;eventlog;журнал;файл журналу;системні повідомлення;журнал системи;системний журнал;журнал ядра;журнал розпізнавання;журнал автентифікації;журнал X.Org;журнал journald;журнал служб;перегляд подій;переглядач подій;
+Keywords[uz]=jurnal;jurnal fayli;tizim xabarlari;tizim jurnali;yadro jurnali;autentifikatsiya jurnali;X.org jurnali;journald jurnali;xizmatlar jurnallari;Hodisalar körgiçi;eventvwr;eventlog;
 Keywords[zh_CN]=log;logfile;system messages;system log;kernel log;authentication log;X.org log;journald log;services logs;Event Viewer;eventvwr;eventlog;日志;日志文件;系统消息;系统日志;内核日志;身份验证日志;X.org 日志;journald 日志;事件查看器;事件日志;rizhi;rizhiwenjian;xitongxiaoxi;xitongrizhi;neiherizhi;shenfenyanzhengrizhi;shijianchakanqi;shijianrizhi;
 Keywords[zh_TW]=log;logfile;system messages;system log;kernel log;authentication log;X.org log;journald log;services logs;Event Viewer;eventvwr;eventlog;系統紀錄;紀錄檔;記錄;系統訊息;
 
@@ -111,6 +112,7 @@ Name[th]=ปูมบันทึกระบบ
 Name[tr]=K Sistem Günlüğü
 Name[ug]=KSystemLog
 Name[uk]=KSystemLog
+Name[uz]=KSystemLog
 Name[zh_CN]=KSystemLog 系统日志
 Name[zh_TW]=KSystemLog
 
@@ -175,6 +177,7 @@ Comment[th]=เครื่องมือแสดงปูมบันทึ�
 Comment[tr]=Sistem günlük kayıtlarını görüntüleme aracı
 Comment[ug]=سىستېما خاتىرىسىنى كۆرۈش قورالى
 Comment[uk]=Засіб перегляду системних журналів
+Comment[uz]=Tizim jurnallarini köriş vositasi
 Comment[zh_CN]=系统日志查看工具
 Comment[zh_TW]=系統紀錄檢視工具
 
@@ -237,5 +240,6 @@ GenericName[th]=แสดงปูมบันทึกของระบบ
 GenericName[tr]=Sistem Günlüğü Görüntüleyicisi
 GenericName[ug]=سىستېما خاتىرىسى كۆرگۈچ
 GenericName[uk]=Переглядач системних журналів
+GenericName[uz]=Tizim jurnali körgiçi
 GenericName[zh_CN]=系统日志查看器
 GenericName[zh_TW]=系統紀錄檔檢視器
