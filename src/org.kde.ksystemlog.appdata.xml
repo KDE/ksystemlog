@@ -49,6 +49,7 @@
   <name xml:lang="tr">K Sistem Günlüğü</name>
   <name xml:lang="ug">K سىستېما خاتىرىسى</name>
   <name xml:lang="uk">KSystemLog</name>
+  <name xml:lang="uz">KSystemLog</name>
   <name xml:lang="zh-CN">KSystemLog 系统日志</name>
   <name xml:lang="zh-TW">KSystemLog</name>
   <summary>system log viewer</summary>
@@ -95,6 +96,7 @@
   <summary xml:lang="tr">sistem günlüğü görüntüleyicisi</summary>
   <summary xml:lang="ug">سىستېما خاتىرىسى كۆرگۈچ</summary>
   <summary xml:lang="uk">Переглядач системних журналів</summary>
+  <summary xml:lang="uz">tizim jurnali körgiçi</summary>
   <summary xml:lang="zh-CN">系统日志查看器</summary>
   <summary xml:lang="zh-TW">系統日誌檢視器</summary>
   <description>
@@ -143,6 +145,7 @@
     <p xml:lang="tr">K Sistem Günlüğü, sisteminizin tüm günlüklerini gösterir. Günlükler Genel (varsayılan sistem günlüğü, kimlik doğrulama, çekirdek, X.org vb.) ve isteğe bağlı hizmetler (Apache, Cups vb.) olarak gruplanır. Günlük dosyalarınızı rahatça okuyabilmeniz için birçok özellik içerir:</p>
     <p xml:lang="ug">K سىستېما خاتىرىسى سىستېمىدىكى ھەممە خاتىرىنى كۆرسىتەلەيدۇ ئادەتتىكى (كۆڭۈلدىكى سىستېما خاتىرىسى، دەلىللەش، يادرو، X.org …) ۋە قوشۇمچە مۇلازىمەت (Apache، Cups قاتارلىق) كە ئاساسەن تۈرگە ئايرىلىدۇ. ئۇنىڭ خاتىرە ھۆججىتىنى ئوقۇشنى تېخىمۇ قولايلاشتۇرىدىغان نۇرغۇن ئىقتىدارى بار:</p>
     <p xml:lang="uk">KSystemLog може показувати усі журнали роботи вашої системи. Журнали поділено на загальні (типовий журнал системи, журнал розпізнавання, журнал ядра, журнал X.org...) та додаткові журнали служб (Apache, CUPS тощо). Передбачено багато можливостей для зручного перегляду журналів:</p>
+    <p xml:lang="uz">KSystemLog tizimingizning barça jurnallarini Umumiy (Standart tizim jurnali, Autentifikatsiya, Yadro, X.org...) va ixtiyoriy Xizmatlar (Apache, Cups va h.k.) böyiça guruhlangan holda körsatadi. U jurnal fayllarini qulay öqiş uçun köplab funksiyalarni öz içiga oladi:</p>
     <p xml:lang="zh-CN">KSystemLog 能够显示系统的所有日志，并可按照常规 (默认系统日志、身份验证、内核、X.org...)和额外服务 (Apache、Cups 等) 进行分组。它的界面功能强大，让您可以方便清晰地阅读日志文件：</p>
     <p xml:lang="zh-TW">KSystemLog 顯示您系統的所有日誌，並分類成「一般」（預設系統日誌、認證、內核及 X.org 等…），和選用服務（Apache、Cups 等等…）。其包含許多能讓您更好閱讀日誌檔案的功能：</p>
     <ul>
@@ -190,6 +193,7 @@
       <li xml:lang="tr">Günlük dosyalarını önceliklerine göre renklendir</li>
       <li xml:lang="ug">خاتىرە قۇرىنىڭ مۇھىملىقىغا ئاساسەن رەڭ بېرىدۇ</li>
       <li xml:lang="uk">Розфарбовування записів журналу за їхньою критичністю</li>
+      <li xml:lang="uz">Jurnal satrlarini muhimlik darajasiga qarab ranglaş</li>
       <li xml:lang="zh-CN">根据严重程度将日志信息行显示为不同颜色</li>
       <li xml:lang="zh-TW">基於日誌中行的重要性上色</li>
       <li>Tabbed view to allow displaying several logs at the same time</li>
@@ -235,6 +239,7 @@
       <li xml:lang="tr">Aynı anda birden çok günlüğü görüntüleyebilmek için sekmeli görünüm</li>
       <li xml:lang="ug">بەتكۈچ كۆرۈنۈشتە بىرلا ۋاقىتتا بىر قانچە خاتىرىنى كۆرسەتكىلى بولىدۇ</li>
       <li xml:lang="uk">Перегляд з вкладками, який надає вам змогу бачити декілька журналів одразу</li>
+      <li xml:lang="uz">Bir vaqtning özida bir neçta jurnallarni körsatişga imkon beruvçi varaqali köriniş</li>
       <li xml:lang="zh-CN">标签页视图，可同时显示多个日志</li>
       <li xml:lang="zh-TW">分頁檢視，允許同時顯示多個日誌</li>
       <li>Auto display new lines logged</li>
@@ -281,6 +286,7 @@
       <li xml:lang="tr">Yeni günlüklenen satırları kendiliğinden göster</li>
       <li xml:lang="ug">يېڭىدىن خاتىرىلىگەن قۇرنى ئۆزلۈكىدىن كۆرسىتىدۇ</li>
       <li xml:lang="uk">Автоматичний показ нових рядків журналу</li>
+      <li xml:lang="uz">Qayd etilgan yangi satrlarni avtomatik körsatiş</li>
       <li xml:lang="zh-CN">自动显示新日志记录</li>
       <li xml:lang="zh-TW">自動顯示新記錄的行</li>
       <li>Detailed information for each log lines</li>
@@ -327,6 +333,7 @@
       <li xml:lang="tr">Her bir günlük satırı için ayrıntılı bilgi</li>
       <li xml:lang="ug">ھەر بىر خاتىرە قۇرىنىڭ تەپسىلىي ئۇچۇرى</li>
       <li xml:lang="uk">Докладна інформація щодо кожного рядка журналу</li>
+      <li xml:lang="uz">Har bir jurnal satri uçun batafsil maʼlumot</li>
       <li xml:lang="zh-CN">每行日志均可显示详情</li>
       <li xml:lang="zh-TW">詳細列出每行日誌的資訊</li>
     </ul>
