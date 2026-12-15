@@ -6,13 +6,14 @@
 # Maris Nartiss <maris.kde@gmail.com>, 2008, 2009.
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # SPDX-FileCopyrightText: 2025-2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: ksystemlog\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-21 01:14+0000\n"
-"PO-Revision-Date: 2026-11-30 15:25+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:32+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -36,7 +37,7 @@ msgstr "viesturs.zarins@mii.lu.lv, toms.trasuns@posteo.net"
 #: src/config/ksystemlog.kcfg:13
 #, kde-format
 msgid "Load this log mode at startup."
-msgstr "Sākot darbu, ielādēt šo žurnāla moduli."
+msgstr "Sākot darbu, ielādēt šo žurnāla režīmu."
 
 #. i18n: ectx: label, entry (MaxLines), group (KSystemLogGeneral)
 #: src/config/ksystemlog.kcfg:18
@@ -48,7 +49,7 @@ msgstr "Attēlojamo žurnāla rindu skaita ierobežojums."
 #: src/config/ksystemlog.kcfg:23
 #, kde-format
 msgid "Option is true if the user wants to delete repeated log lines."
-msgstr "Opcijas ir patiesa, kad lietotājs vēlas dzēst dublētas žurnāla rindas."
+msgstr "Opcija ir patiesa, ja lietotājs vēlas dzēst atkārtotas žurnāla rindas."
 
 #. i18n: ectx: label, entry (DeleteProcessIdentifier), group (KSystemLogGeneral)
 #: src/config/ksystemlog.kcfg:28
@@ -56,8 +57,7 @@ msgstr "Opcijas ir patiesa, kad lietotājs vēlas dzēst dublētas žurnāla rin
 msgid ""
 "Option is true if the PID in the process column of the SystemLog is to be "
 "omitted."
-msgstr ""
-"Opcijas ir patiesa, ja „SystemLog“ procesa kolonā nevēlaties rādīt PID."
+msgstr "Opcija ir patiesa, ja „SystemLog“ procesa kolonnā nav jārāda PID."
 
 #. i18n: ectx: label, entry (ColorizeLogLines), group (KSystemLogGeneral)
 #: src/config/ksystemlog.kcfg:33
@@ -73,7 +73,7 @@ msgstr ""
 #: src/config/ksystemlog.kcfg:39
 #, kde-format
 msgid "Whether the tooltips are enabled."
-msgstr "Vai ir ieslēgtas paskaidres"
+msgstr "Vai ir ieslēgtas paskaidres."
 
 #. i18n: ectx: label, entry (NewLinesDisplayed), group (KSystemLogGeneral)
 #: src/config/ksystemlog.kcfg:44
@@ -126,7 +126,7 @@ msgstr "Iestatījumi"
 #: src/configurationDialog.cpp:80
 #, kde-format
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #. i18n: ectx: property (text), widget (QPushButton, previous)
 #: src/detailDialog.cpp:27 src/lib/logViewSearchWidgetBase.ui:68
@@ -291,13 +291,13 @@ msgstr "Palaišana"
 #: src/generalConfigurationWidgetBase.ui:26
 #, kde-format
 msgid "Load &this log mode at startup:"
-msgstr "&Sākot darbu, ielādēt šo žurnāla moduli:"
+msgstr "&Sākot darbu, ielādēt šo žurnāla režīmu:"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, startupLogMode)
 #: src/generalConfigurationWidgetBase.ui:36
 #, kde-format
 msgid "The log mode which is loaded by default at startup"
-msgstr "Žurnāla modulis, ko pēc noklusējuma ielādēt palaižoties"
+msgstr "Žurnāla režīms, ko pēc noklusējuma ielādēt palaižoties"
 
 #. i18n: ectx: property (whatsThis), widget (QComboBox, startupLogMode)
 #: src/generalConfigurationWidgetBase.ui:39
@@ -306,7 +306,7 @@ msgid ""
 "The log mode loaded by default at startup. Choose 'No Log Mode' if you do "
 "not want this to happen."
 msgstr ""
-"Žurnāla modulis, ko pēc noklusējuma ielādēt, programmu palaižot. Ja "
+"Žurnāla režīms, ko pēc noklusējuma ielādēt, programmu palaižot. Ja "
 "nevēlaties neko ielādēt, izvēlieties „Žurnāla režīma nav“."
 
 #. i18n: ectx: property (title), widget (QGroupBox, linesNumberGroupbox)
@@ -344,8 +344,8 @@ msgid ""
 "Select this option if you want to delete duplicate log lines <b>(may be "
 "slow)</b>."
 msgstr ""
-"Atzīmējiet šo iespēju, ja vēlaties dzēst atkārtojošās žurnāla rindas <b>(var "
-"būt lēns)</b>."
+"Atzīmējiet šo opciju, ja vēlaties dzēst atkārtotās žurnāla rindas <b>(var "
+"būt lēni)</b>."
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, deleteDuplicatedLines)
 #: src/generalConfigurationWidgetBase.ui:99
@@ -354,14 +354,14 @@ msgid ""
 "Select this option if you want to delete duplicate log lines. <b>This option "
 "can slow log reading</b>."
 msgstr ""
-"Izvēlieties šo iespēju, ja vēlaties dzēst atkārtojošās žurnāla rindas. <b>Šī "
-"iespēja žurnālu lasīšanu padarīs lēnāku</b>."
+"Atzīmējiet šo opciju, ja vēlaties dzēst atkārtotās žurnāla rindas. <b>Šī "
+"opcija var palēnināt žurnāla lasīšanu</b>."
 
 #. i18n: ectx: property (text), widget (QCheckBox, deleteDuplicatedLines)
 #: src/generalConfigurationWidgetBase.ui:102
 #, kde-format
 msgid "Remove &duplicate log lines (may be slower)"
-msgstr "Izņemt &atkārtojošās žurnāla rindas (var būt lēns)"
+msgstr "Izņemt &atkārtotās žurnāla rindas (var būt lēnāk)"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
 #. i18n: ectx: property (title), widget (QGroupBox, optionsGroupbox)
@@ -386,9 +386,9 @@ msgid ""
 "will be removed."
 msgstr ""
 "Atlasiet šo opciju, ja vēlaties izņemt procesa identifikatoru no procesa "
-"nosaukuma. Piemēram, <b>Process</b> kolonna var saturēt apmēram šādu tekstu "
-"<i>cron<b>[3433]</b></i>. Ieslēdzot šo opciju, treknrakstā parādītā daļā "
-"netiks rādīta."
+"nosaukuma. Piemēram, <b>Process</b> kolonna var saturēt, piemēram, šādu "
+"tekstu: <i>cron<b>[3433]</b></i>. Ieslēdzot šo opciju, treknrakstā parādītā "
+"daļa netiks rādīta."
 
 #. i18n: ectx: property (text), widget (QCheckBox, deleteProcessId)
 #: src/generalConfigurationWidgetBase.ui:124
@@ -412,8 +412,8 @@ msgid ""
 "example, errors will be shown in red, warnings in orange, and so on. This "
 "will help you to see problems more easily."
 msgstr ""
-"Šī opcija ļauj iekrāsot žurnāla rindas, atkarībā no to žurnalēšanas līmeņa. "
-"Piemēram, kļūdas būs sarkanā krāsa, brīdinājumi oranžā utt. Tas palīdzēs "
+"Šī opcija ļauj iekrāsot žurnāla rindas atkarībā no to žurnalēšanas līmeņa. "
+"Piemēram, kļūdas būs sarkanā krāsā, brīdinājumi oranžā utt. Tas palīdzēs "
 "ātrāk ieraudzīt problēmas."
 
 #. i18n: ectx: property (text), widget (QCheckBox, colorizeLogLines)
@@ -478,12 +478,12 @@ msgid ""
 "versions) and falls back to the traditional format (such as <i>Oct  9 "
 "23:15:00</i>)."
 msgstr ""
-"Izvēlieties laika spiedoga formātu, kas tiks rakstīts katras rindas sākumā "
-"„syslog“ žurnāla datnēs (Sistēma, Autentifikācija, Dēmoni, „Cron“, "
-"Postfix...). <i>Automātisks</i> konstatē ISO 8601 laika spiedogus (piemēram, "
-"<i>2026-10-09T23:15:00.123456+09:00</i>, kas ir noklusējums jaunākajām "
-"„rsyslog“ versijām), bet kā rezervi lieto tradicionālo formātu (piemēram, "
-"<i>Okt.  9 23:15:00</i>)."
+"Izvēlieties laika spiedoga formātu, kas ir rakstīts katras rindas sākumā "
+"„syslog“ stila žurnāla datnēs (Sistēma, Autentifikācija, Dēmoni, „Cron“, "
+"„Postfix“…). <i>Automātiska noteikšana</i> atpazīst ISO 8601 laika spiedogus "
+"(piemēram, <i>2026-10-09T23:15:00.123456+09:00</i>, kas ir noklusējums "
+"jaunākajās „rsyslog“ versijās), bet citādi lieto tradicionālo formātu "
+"(piemēram, <i>Oct  9 23:15:00</i>)."
 
 #. i18n: ectx: property (text), widget (QLabel, syslogCustomDateFormatLabel)
 #: src/generalConfigurationWidgetBase.ui:206
@@ -498,8 +498,8 @@ msgid ""
 "A Qt date format string, for example <i>yyyy-MM-dd HH:mm:ss</i> or <i>dd/MMM/"
 "yyyy:HH:mm:ss</i>."
 msgstr ""
-"„Qt“ datuma formāta virkne, piemēram, <i>gggg-MM-dd HH:mm:ss</i> vai <i>dd/"
-"MMM/gggg:HH:mm:ss</i>."
+"„Qt“ datuma formāta virkne, piemēram, <i>yyyy-MM-dd HH:mm:ss</i> vai <i>dd/"
+"MMM/yyyy:HH:mm:ss</i>."
 
 #. i18n: ectx: property (whatsThis), widget (QLineEdit, syslogCustomDateFormat)
 #: src/generalConfigurationWidgetBase.ui:219
@@ -510,8 +510,8 @@ msgid ""
 "of as many space separated words as this format. If the format has no year, "
 "the current year is used."
 msgstr ""
-"Lietotais formāts, kad ir atlasīts <i>Pielāgots</i>, lietojot, „QDateTime“ "
-"formāta sintaksi (gggg, MM, MMM, dd, d, HH, mm, ss, zzz, t...). Laika "
+"Lietotais formāts, kad ir atlasīts <i>Pielāgots</i>, lietojot „QDateTime“ "
+"formāta sintaksi (yyyy, MM, MMM, dd, d, HH, mm, ss, zzz, t...). Laika "
 "spiedogs ir izveidots no tik daudziem ar atstarpi atdalītiem vārdiem, cik ir "
 "šajā formātā. Ja formātam nav norādīts gads, tiek lietots pašreizējais gads."
 
@@ -543,7 +543,7 @@ msgstr "Žurnālu rīkjosla"
 #: src/ksystemlogui.rc:64
 #, kde-format
 msgid "Main Toolbar"
-msgstr "Pamata rīkjosla"
+msgstr "Galvenā rīkjosla"
 
 #: src/lib/fileAnalyzer.cpp:100 src/modes/audit/auditAnalyzer.cpp:208
 #, kde-format
@@ -578,7 +578,7 @@ msgstr "Informācija"
 #: src/lib/globals.cpp:122
 #, kde-format
 msgid "Notice"
-msgstr "Informācija"
+msgstr "Paziņojums"
 
 #: src/lib/globals.cpp:126
 #, kde-format
@@ -624,17 +624,17 @@ msgstr "Ielādēšanas progress..."
 #, kde-format
 msgid "Loading <b>%2</b>...<br /><i>%3</i> - (<b>%4</b>)"
 msgid_plural "Loading <b>%2</b>...<br /><i>%3</i> - (<b>%4</b>/%1 files)"
-msgstr[0] "Ielādē <b>%2</b>...<br /><i>%3</i> — (<b>%4</b>no %1 datnes)"
-msgstr[1] "Ielādē <b>%2</b>...<br /><i>%3</i> — (<b>%4</b>no %1 datnēm)"
-msgstr[2] "Ielādē <b>%2</b>...<br /><i>%3</i> — (<b>%4</b>no %1 datnēm)"
+msgstr[0] "Ielādē <b>%2</b>...<br /><i>%3</i> — (<b>%4</b> no %1 datnes)"
+msgstr[1] "Ielādē <b>%2</b>...<br /><i>%3</i> — (<b>%4</b> no %1 datnēm)"
+msgstr[2] "Ielādē <b>%2</b>...<br /><i>%3</i> — (<b>%4</b> no %1 datnēm)"
 
 #: src/lib/loadingBar.cpp:64
 #, kde-format
 msgid "Reloading <b>%2</b>...<br /><i>%3</i> - (<b>%4</b>)"
 msgid_plural "Reloading <b>%2</b>...<br /><i>%3</i> - (<b>%4</b>/%1 files)"
-msgstr[0] "Pārlādē <b>%2</b>...<br /><i>%3</i> — (<b>%4</b>no %1 datnes)"
-msgstr[1] "Pārlādē <b>%2</b>...<br /><i>%3</i> — (<b>%4</b>no %1 datnēm)"
-msgstr[2] "Pārlādē <b>%2</b>...<br /><i>%3</i> — (<b>%4</b>no %1 datnes)"
+msgstr[0] "Pārlādē <b>%2</b>...<br /><i>%3</i> — (<b>%4</b> no %1 datnes)"
+msgstr[1] "Pārlādē <b>%2</b>...<br /><i>%3</i> — (<b>%4</b> no %1 datnēm)"
+msgstr[2] "Pārlādē <b>%2</b>...<br /><i>%3</i> — (<b>%4</b> no %1 datnēm)"
 
 #: src/lib/loadingBar.cpp:75
 #, kde-format
@@ -665,7 +665,7 @@ msgstr "Datne „%1“ nepastāv."
 #: src/lib/localLogFileReader.cpp:134
 #, kde-format
 msgid "Unable to uncompress the '%2' format of '%1'."
-msgstr "Neizdevās atspiest „%2“ formātā „%1“."
+msgstr "Neizdevās atspiest „%1“ („%2“ formāts)."
 
 #: src/lib/localLogFileReader.cpp:135
 #, kde-format
@@ -764,7 +764,7 @@ msgstr "---------------------------------------\n"
 msgid ""
 "You have selected too many lines. Please only select important log lines."
 msgstr ""
-"Jūs atlasījāt pārāk daudz rindu. Atlasieties tikai svarīgās žurnāla rindas."
+"Jūs atlasījāt pārāk daudz rindu. Atlasiet tikai svarīgās žurnāla rindas."
 
 #: src/lib/logViewExport.cpp:63
 #, kde-format
@@ -803,14 +803,14 @@ msgstr "Saglabāt atlasītos žurnāla ierakstus uz..."
 #, kde-format
 msgid "1 log line saved to '%2'."
 msgid_plural "%1 log lines saved to '%2'."
-msgstr[0] "%1 žurnāla rinda saglabāta „%2“."
-msgstr[1] "%1 žurnāla rindas saglabātas „%2“."
-msgstr[2] "%1 žurnāla rindu saglabāts „%2“."
+msgstr[0] "%1 žurnāla rinda saglabāta datnē „%2“."
+msgstr[1] "%1 žurnāla rindas saglabātas datnē „%2“."
+msgstr[2] "%1 žurnāla rindu saglabāts datnē „%2“."
 
 #: src/lib/logViewExport.cpp:244
 #, kde-format
 msgid "Unable to save file '%1': Permission Denied."
-msgstr "Neizdevās saglabāt datni „%1“: Pieeja ir liegta."
+msgstr "Neizdevās saglabāt datni „%1“: pieeja ir liegta."
 
 #: src/lib/logViewExport.cpp:245
 #, kde-format
@@ -852,7 +852,9 @@ msgstr "Izvēlieties filtrēto kolonnu"
 msgid ""
 "Allows you to apply the item filter only on the specified column here. "
 "\"<i>All</i>\" column means no specific filter."
-msgstr "Ļauj pielietot ierakstu filtru tikai vienai kolonnai.  <i>Visas</i>\" nozīmē ka nav speciāla filtra."
+msgstr ""
+"Ļauj lietot ierakstu filtru tikai norādītajai kolonnai. Kolonna „<i>Visas</"
+"i>“ nozīmē, ka nav īpaša filtra."
 
 #: src/lib/logViewFilterWidget.cpp:156 src/lib/logViewFilterWidget.cpp:173
 #, kde-format
@@ -867,7 +869,7 @@ msgstr "Sasniegtas saraksta beigas."
 #: src/lib/logViewSearchWidget.cpp:241
 #, kde-format
 msgid "Phrase not found."
-msgstr "Frāze nav atrasta"
+msgstr "Frāze nav atrasta."
 
 #. i18n: ectx: property (text), widget (QLabel, searchLabel)
 #: src/lib/logViewSearchWidgetBase.ui:41
@@ -1145,7 +1147,7 @@ msgstr "KDE sistēmas žurnālu skatītājs"
 #: src/main.cpp:28
 #, kde-format
 msgid "(C) 2007-2015, Nicolas Ternisien"
-msgstr "(C) 2007—2015, Nicolas Ternisien"
+msgstr "(C) 2007–2015, Nicolas Ternisien"
 
 #: src/main.cpp:29
 #, kde-format
@@ -1174,7 +1176,7 @@ msgstr "Vyacheslav Matyushin"
 #: src/main.cpp:38
 #, kde-format
 msgid "Journald mode, bugfixes"
-msgstr "„Journald“ režīms, kļūda labojumi"
+msgstr "„Journald“ režīms, kļūdu labojumi"
 
 #: src/main.cpp:39
 #, kde-format
@@ -1235,7 +1237,7 @@ msgid ""
 "Resumes the watching of the current log. This action is only available when "
 "the user has already paused the reading."
 msgstr ""
-"Atsāk aktīvā žurnāla pārraudzīšanu. Šī darbība ir pieejama tikai, ja "
+"Atsāk aktīvā žurnāla pārraudzīšanu. Šī darbība ir pieejama tikai tad, ja "
 "lietotājs ir apturējis lasīšanu."
 
 #: src/mainWindow.cpp:341
@@ -1272,7 +1274,8 @@ msgstr "Atvērt datni programmā „KSystemLog“"
 #: src/mainWindow.cpp:521
 #, kde-format
 msgid "Opens a file in KSystemLog and displays its content in the current tab."
-msgstr "Atver datni programmā „KSystemLog“ un parāda tā saturu aktīvajā cilnē."
+msgstr ""
+"Atver datni programmā „KSystemLog“ un parāda tās saturu aktīvajā cilnē."
 
 #: src/mainWindow.cpp:524
 #, kde-format
@@ -1290,8 +1293,8 @@ msgid ""
 "Prints the selection. Simply select the important lines and click on this "
 "menu entry to print the selection."
 msgstr ""
-"Drukā atlasīto. Vienkārši atlasiet svarīgās rindas un nospiediet šo "
-"atlasīšanas ierakstu."
+"Drukā atlasīto. Vienkārši atlasiet svarīgās rindas un noklikšķiniet uz šī "
+"izvēlnes ieraksta, lai tās izdrukātu."
 
 #: src/mainWindow.cpp:532
 #, kde-format
@@ -1366,8 +1369,8 @@ msgid ""
 "This action opens all main categories. This is enabled only if an option has "
 "been selected in the <b>Group By</b> menu."
 msgstr ""
-"Šī darbība atver visas galvenās kategorijas. Tā ir ieslēgta tikai, ja ir "
-"atlasīta kāda no iespējām <b>Grupēt pēc</b> izvēlnē."
+"Šī darbība atver visas galvenās kategorijas. Tā ir ieslēgta tikai tad, ja ir "
+"atlasīta kāda no iespējām izvēlnē <b>Grupēt pēc</b>."
 
 #: src/mainWindow.cpp:569
 #, kde-format
@@ -1385,13 +1388,13 @@ msgid ""
 "This action closes all main categories. This is enabled only if an option "
 "has been selected in the <b>Group By</b> menu."
 msgstr ""
-"Šī darbība aizver visas galvenās kategorijas. Tā ir ieslēgta tikai, ja ir "
-"atlasīta kāda no iespējām <b>Grupēt pēc</b> izvēlnē."
+"Šī darbība aizver visas galvenās kategorijas. Tā ir ieslēgta tikai tad, ja "
+"ir atlasīta kāda no iespējām izvēlnē <b>Grupēt pēc</b>."
 
 #: src/mainWindow.cpp:578
 #, kde-format
 msgid "&Email Selection..."
-msgstr "Atlasīto uz &e-pastu..."
+msgstr "Sūtīt atlasīto pa &e-pastu…"
 
 #: src/mainWindow.cpp:580
 #, kde-format
@@ -1535,7 +1538,7 @@ msgid ""
 "Reloads the current log, if you want to be sure that the view is correctly "
 "updated."
 msgstr ""
-"Pārlādē aktīvo žurnālu, ja vēlaties būt drošs, ka tā skats ir korekti "
+"Pārlādē aktīvo žurnālu, ja vēlaties pārliecināties, ka skats ir pareizi "
 "atjaunināts."
 
 #: src/mainWindow.cpp:672
@@ -1556,7 +1559,7 @@ msgid ""
 "b> and <b>Next</b> buttons."
 msgstr ""
 "Parāda logu, kas satur informāciju par atlasīto rindu. No šī loga varēsiet "
-"iet cauri žurnāliem, izmantojot pogas <p>Iepriekšējais</p> un <b>Nākamais</"
+"iet cauri žurnāliem, izmantojot pogas <b>Iepriekšējais</b> un <b>Nākamais</"
 "b>."
 
 #: src/mainWindow.cpp:682
@@ -1574,8 +1577,8 @@ msgstr "Ieslēgt/izslēgt paskaidres aktīvajā skatā"
 msgid ""
 "Disables/Enables the tooltip displayed when the cursor hovers a log line."
 msgstr ""
-"Ieslēdz/Izslēdz vai aktīvajā skatā rādīt paskaidres, ar kursoru uzkavējoties "
-"uz rindas."
+"Ieslēdz/izslēdz paskaidres, kas tiek rādītas, kursoram kavējoties virs "
+"žurnāla rindas."
 
 #: src/mainWindow.cpp:690
 #, kde-format
@@ -1595,8 +1598,8 @@ msgid ""
 "log each time it is refreshed."
 msgstr ""
 "Vai ritināt uz jaunajām rindām, kad izmainās žurnāls. Atzīmējiet šo, ja "
-"vēlaties, ka programma automātiski ritina līdz žurnāla datnes apakšai "
-"ikreiz, kad tas tiek atsvaidzināts."
+"vēlaties, lai programma automātiski ritinātu līdz žurnāla beigām ikreiz, kad "
+"tas tiek atsvaidzināts."
 
 #: src/mainWindow.cpp:753
 #, kde-format
@@ -1647,7 +1650,7 @@ msgid ""
 "hardware components of your computer, like notebook batteries, reset "
 "buttons..."
 msgstr ""
-"Aktīvajā cilnē parāda APCI žurnālu. ACPI pārvalda datora pamata aparatūru, "
+"Aktīvajā cilnē parāda ACPI žurnālu. ACPI pārvalda datora pamata aparatūru, "
 "piemēram, baterijas, pārstartēšanas pogu u.c."
 
 #: src/modes/apache/apacheAccessAnalyzer.cpp:19
@@ -1744,7 +1747,8 @@ msgid ""
 "web server."
 msgstr ""
 "Aktīvajā cilnē parāda „Apache“ piekļuves žurnālu. „Apache“ ir pasaulē "
-"populārākais tīmekļa serveris."
+"populārākais tīmekļa serveris. Šajā žurnālā tiek saglabāti visi „Apache“ "
+"tīmekļa servera apstrādātie pieprasījumi."
 
 #: src/modes/apache/apacheAnalyzer.cpp:19
 #, kde-format
@@ -1819,7 +1823,8 @@ msgstr "Audita žurnāls"
 #: src/modes/audit/auditConfigurationWidget.cpp:18
 #, kde-format
 msgid "<p>These files will be analyzed to show the <b>Audit logs</b>.</p>"
-msgstr "<p>Lai parādītu <b>Audita žurnālus</b>, tiks analizēts šīs datnes.</p>"
+msgstr ""
+"<p>Lai parādītu <b>audita žurnālus</b>, tiks analizētas šīs datnes.</p>"
 
 #: src/modes/audit/auditLogMode.cpp:26
 #, kde-format
@@ -1850,12 +1855,12 @@ msgstr "Žurnāla datne nepastāv. Režīms nebūs pieejams."
 #: src/modes/authentication/authenticationConfigurationWidget.cpp:23
 #, kde-format
 msgid "Authentication Log File"
-msgstr "Autentificēšanās žurnāla datne"
+msgstr "Autentificēšanas žurnāla datne"
 
 #: src/modes/authentication/authenticationConfigurationWidget.cpp:33
 #, kde-format
 msgid "Authentication log file:"
-msgstr "Autentificēšanās žurnāla datne:"
+msgstr "Autentificēšanas žurnāla datne:"
 
 #: src/modes/authentication/authenticationConfigurationWidget.cpp:38
 #, kde-format
@@ -1863,7 +1868,7 @@ msgid ""
 "You can type or choose the authentication log file (example: <i>/var/log/"
 "auth.log</i>)."
 msgstr ""
-"Jūs varat ievadīt vai izvēlēties autentificēšanās žurnāla datni (piemēram, "
+"Jūs varat ievadīt vai izvēlēties autentificēšanas žurnāla datni (piemēram, "
 "<i>/var/log/auth.log</i>)."
 
 #: src/modes/authentication/authenticationConfigurationWidget.cpp:40
@@ -1873,14 +1878,14 @@ msgid ""
 "analyzed when you select the <b>Authentication log</b> menu. Generally, its "
 "name is <i>/var/log/auth.log</i>"
 msgstr ""
-"Jūs varat ievadīt vai izvēlēties autentificēšanās žurnāla datni. Šī datne "
+"Jūs varat ievadīt vai izvēlēties autentificēšanas žurnāla datni. Šī datne "
 "tiks analizēta, kad atlasīsiet <b>Autentificēšanas žurnāla</b> izvēlni. "
 "Parasti tās nosaukums ir <i>/var/log/auth.log</i>"
 
 #: src/modes/authentication/authenticationLogMode.cpp:28
 #, kde-format
 msgid "Display the authentication log."
-msgstr "Rādīt autentificēšanās žurnālu."
+msgstr "Rādīt autentificēšanas žurnālu."
 
 #: src/modes/authentication/authenticationLogMode.cpp:30
 #, kde-format
@@ -1889,9 +1894,9 @@ msgid ""
 "logins made by each user of the system, and can help you to know if someone "
 "tried to crack your system."
 msgstr ""
-"Parāda aktīvajā cilnē autentificēšanās žurnālu. Šajā žurnālā tiek "
-"pierakstītas visas lietotāju ierakstīšanās sistēmā. Tas var palīdzēt "
-"noteikt, vai kāds nav mēģinājis sistēmā ielauzties."
+"Aktīvajā cilnē parāda autentificēšanas žurnālu. Šajā žurnālā tiek "
+"pierakstītas visas lietotāju pieteikšanās sistēmā. Tas var palīdzēt noteikt, "
+"vai kāds nav mēģinājis sistēmā ielauzties."
 
 #: src/modes/base/fileList.cpp:33
 #, kde-format
@@ -2170,7 +2175,7 @@ msgstr ""
 "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
 "right:0px; -qt-block-indent:0; text-indent:0px;\">Pārvieto atlasītās datnes "
 "sarakstā lejup. Šī opcija ļauj datnes nolasīt <span style=\" font-weight:600;"
-"\">pēdējās </span> ar „KSystemLog“.</p></body></html>"
+"\">pēdējās</span> ar „KSystemLog“.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QPushButton, down)
 #: src/modes/base/fileListBase.ui:150
@@ -2237,8 +2242,8 @@ msgstr ""
 "</style></head><body style=\" font-family:'Sans Serif'; font-size:9pt; font-"
 "weight:400; font-style:normal;\">\n"
 "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
-"right:0px; -qt-block-indent:0; text-indent:0px;\">Te ir redzams ar visām "
-"datnēm, ko nolasīs „KSystemLog“, lai parādītu pašreizējās žurnāla rindas.</"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Šeit ir saraksts ar visām "
+"datnēm, ko „KSystemLog“ nolasīs, lai parādītu pašreizējās žurnāla rindas.</"
 "p></body></html>"
 
 #. i18n: ectx: property (text), widget (QListWidget, fileList)
@@ -2473,7 +2478,7 @@ msgstr ""
 "weight:400; font-style:normal;\">\n"
 "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
 "right:0px; -qt-block-indent:0; text-indent:0px;\">Atlasītās datnes pārvieto "
-"sarakstā augšup. Šī opcija ļauj „KSystemLog“ datnes nolasīt <span style=\" "
+"sarakstā lejup. Šī opcija ļauj „KSystemLog“ datnes nolasīt <span style=\" "
 "font-weight:600;\">pēdējās</span>.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QLabel, notes)
@@ -2488,7 +2493,7 @@ msgid ""
 msgstr ""
 "<p style='margin-top:0px;margin-bottom:0px;'><b>Piezīmes:</b></p><ul "
 "style='margin-top:0px'><li>Datnes lasa tādā secībā, kādā tās ir šajā "
-"sarakstā.</li><li>Pieņem gan saspiestus gan vienkārša teksta datnes<i>(*."
+"sarakstā.</li><li>Pieņem gan saspiestas, gan vienkārša teksta datnes <i>(*."
 "log, *.gz, *.bz2,...)</i>.</li><li>Pievienojot datnes, izmantojiet <b>'*'</"
 "b> simbolu, lai atlasītu vairākas žurnāla datnes.</li></ul>"
 
@@ -2621,8 +2626,8 @@ msgid ""
 "New Log Level detected: Please send this log file to the KSystemLog "
 "developer to add it."
 msgstr ""
-"Atrasts nepazīstams žurnalēšanas līmenis: Nosūtiet šo žurnāla datni "
-"pievienošanai „KSysstemLog“ izstrādātājiem."
+"Atrasts nepazīstams žurnalēšanas līmenis: nosūtiet šo žurnāla datni "
+"„KSystemLog“ izstrādātājam, lai to pievienotu."
 
 #: src/modes/cups/cupsConfigurationWidget.cpp:11
 #: src/modes/cups/cupsLogMode.cpp:21
@@ -2810,7 +2815,7 @@ msgstr "Dēmonu žurnāli"
 #, kde-format
 msgid "<p>These files will be analyzed to show the <b>Daemons' Logs</b>.</p>"
 msgstr ""
-"<p>Lai pārbaudītu <b>Dēmonu žurnālus</b>, tiks analizētas šīs datnes.</p>"
+"<p>Lai parādītu <b>dēmonu žurnālus</b>, tiks analizētas šīs datnes.</p>"
 
 #: src/modes/daemon/daemonLogMode.cpp:21
 #, kde-format
@@ -2886,7 +2891,7 @@ msgstr "„Journald“ opcijas"
 #: src/modes/journald/journaldConfigurationWidget.ui:23
 #, kde-format
 msgid "Display log entries from current boot only"
-msgstr "Parādīt žurnāla ierakstus no pašreizējā sāknējuma"
+msgstr "Rādīt žurnāla ierakstus tikai no pašreizējās sāknēšanas"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, entriesTypeComboBox)
 #: src/modes/journald/journaldConfigurationWidget.ui:31
@@ -2922,13 +2927,13 @@ msgstr "Pievienot adresi"
 #: src/modes/journald/journaldConfigurationWidget.ui:114
 #, kde-format
 msgid "Remove address"
-msgstr "Attālā adrese"
+msgstr "Noņemt adresi"
 
 #. i18n: ectx: property (text), widget (QPushButton, modifyAddressButton)
 #: src/modes/journald/journaldConfigurationWidget.ui:124
 #, kde-format
 msgid "Modify address"
-msgstr "Modificēt adrese"
+msgstr "Modificēt adresi"
 
 #: src/modes/journald/journaldFactory.cpp:27
 #, kde-format
@@ -2943,7 +2948,7 @@ msgstr "Lokāls žurnāls"
 #: src/modes/journald/journaldFactory.cpp:46
 #, kde-format
 msgid "All messages"
-msgstr "Visas ziņas"
+msgstr "Visi ziņojumi"
 
 #: src/modes/journald/journaldFactory.cpp:57
 #: src/modes/journald/journaldFactory.cpp:117
@@ -2992,7 +2997,7 @@ msgstr "Rādīt „Journald“ žurnālu."
 #: src/modes/journald/journaldLogMode.cpp:36
 #, kde-format
 msgid "Displays the journald log in the current tab."
-msgstr "Parādīt „Journald“ žurnālu pašreizējā cilnē."
+msgstr "Aktīvajā cilnē parāda „Journald“ žurnālu."
 
 #: src/modes/journald/journaldNetworkAnalyzer.cpp:91
 #, kde-format
@@ -3031,9 +3036,9 @@ msgid ""
 "users who want to know why the Kernel does not detect their hardware or what "
 "is the cause of the last <i>kernel panic/oops</i>."
 msgstr ""
-"Aktīvajā cilnē parāda kodola žurnālu. Šis žurnāls ļoti noder lietotājiem, "
-"kuri vēlas zināt, kāpēc kodols neatrod aparatūru vai kāds ir iemesls pēdējām "
-"<i>kodola panikām vai problēmām</i>."
+"Aktīvajā cilnē parāda kodola žurnālu. Šis žurnāls noder tikai lietotājiem, "
+"kuri vēlas zināt, kāpēc kodols neatrod viņu aparatūru vai kāds ir pēdējās "
+"<i>kodola panikas/oops</i> iemesls."
 
 #: src/modes/open/openLogMode.cpp:22
 #, kde-format
@@ -3070,7 +3075,7 @@ msgstr ""
 #: src/modes/postfix/postfixLogMode.cpp:29
 #, kde-format
 msgid "Display the Postfix log."
-msgstr "Rādīt „postfix“ žurnālu."
+msgstr "Rādīt „Postfix“ žurnālu."
 
 #: src/modes/postfix/postfixLogMode.cpp:31
 #, kde-format
@@ -3098,7 +3103,7 @@ msgid ""
 "protocol developed by Microsoft."
 msgstr ""
 "Aktīvajā cilnē parāda „Netbios“ žurnālu. „Netbios“ ir „Microsoft“ izstrādāts "
-"datņu kopīgošanas protokols."
+"datņu koplietošanas protokols."
 
 #: src/modes/samba/sambaAccessLogMode.cpp:23
 #, kde-format
@@ -3117,7 +3122,7 @@ msgid ""
 "to see connections between your shares and remote hosts."
 msgstr ""
 "Aktīvajā cilnē parāda „Samba“ piekļuves žurnālu. Šis žurnāla režīms ļauj "
-"apskatīt savienojumus no jūsu kopīgojumiem uz attālinātiem datoriem."
+"apskatīt savienojumus starp jūsu koplietojumiem un attālajiem resursdatoriem."
 
 #: src/modes/samba/sambaAnalyzer.cpp:20
 #, kde-format
@@ -3148,7 +3153,7 @@ msgid ""
 "log</b> and <b>Netbios log</b>.</p>"
 msgstr ""
 "<p>Lai parādītu <b>„Samba“ žurnālu</b>, <b>„Samba“ piekļuves žurnālu</b> un "
-"<b>„Netbios“ žurnālu</b> tiks analizētas šīs datnes.</p>"
+"<b>„Netbios“ žurnālu</b>, tiks analizētas šīs datnes.</p>"
 
 #: src/modes/samba/sambaConfigurationWidget.cpp:19
 #, kde-format
@@ -3211,7 +3216,7 @@ msgid ""
 "Displays the Samba log in the current tab. Samba is the file sharing server "
 "which interacts with Microsoft Windows network."
 msgstr ""
-"Aktīvajā cilnē parāda „Samba“ žurnālu. „Samba“ ir datņu kopīgošanas "
+"Aktīvajā cilnē parāda „Samba“ žurnālu. „Samba“ ir datņu koplietošanas "
 "serveris, kas spēj sadarboties ar „Microsoft Windows“ tīkliem."
 
 #: src/modes/system/systemConfigurationWidget.cpp:10
@@ -3298,8 +3303,8 @@ msgid ""
 msgstr ""
 "Aktīvajā cilnē parāda „X.org“ žurnālu. „X.org“ ir serviss, kas ekrānā zīmē "
 "darbvirsmu un pārvalda grafikas aparatūru. Apskatiet šo žurnālu, ja vēlaties "
-"zināt, vai jums ir 3D paātrinātājs vai lai noskaidrotu, kāpēc sistēma "
-"neatpazīst kādu ievades ierīci."
+"zināt, kāpēc jums nav 3D paātrinājuma vai kāpēc sistēma neatpazīst ievades "
+"ierīci."
 
 #: src/modes/xsession/xsessionAnalyzer.cpp:20
 #, kde-format
@@ -3393,9 +3398,9 @@ msgid ""
 "Gnome, Unity, Xfce, LXQt, ...) has not started."
 msgstr ""
 "Aktīvajā cilnē parāda X sesijas žurnālu. X sesijas žurnāls ir vieta, kur "
-"grafiskās programmas raksta savu izvadu. Apskatiet šo žurnālu, ja vēlaties "
-"zināt, kāpēc kāda programma ir avarējusi vai kāpēc nav palaidies displeja "
-"pārvaldnieks („Plasma“, „Gnome“, „Unity“, „Xfce“, „LXQt“ u.c.)"
+"grafiskās programmas raksta savu izvadi. Apskatiet šo žurnālu, ja vēlaties "
+"zināt, kāpēc kāda programma ir avarējusi vai kāpēc nav palaidusies "
+"darbvirsmas vide („Plasma“, „Gnome“, „Unity“, „Xfce“, „LXQt“ u. c.)."
 
 #. i18n("Last updated: %1.",
 #. KLocale::global()->formatTime(lastModification, true, false) ));
