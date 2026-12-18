@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: ksystemlog\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-21 01:14+0000\n"
-"PO-Revision-Date: 2026-12-13 10:32+0200\n"
+"PO-Revision-Date: 2026-12-16 10:15+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -1604,7 +1604,7 @@ msgstr ""
 #: src/mainWindow.cpp:753
 #, kde-format
 msgid "Services"
-msgstr "Servisi"
+msgstr "Pakalpojumi"
 
 #: src/mainWindow.cpp:754
 #, kde-format
@@ -2564,7 +2564,7 @@ msgid ""
 msgstr ""
 "Aktīvajā cilnē parāda plānoto darbu žurnālu. „Cron“ process ir programma, "
 "kas jūsu sistēmā atbild par plānoto darbu palaišanu — drošības pārbaužu, "
-"servisu automātisku pārstartēšanu un citiem. Izmantojiet šo izvēlni, lai "
+"pakalpojumu automātisku pārstartēšanu un citiem. Izmantojiet šo izvēlni, lai "
 "apskatītu nesen darbinātos procesus."
 
 #: src/modes/cups/cupsAccessAnalyzer.cpp:21
@@ -2909,7 +2909,7 @@ msgstr "Parādīt žurnāla ierakstus no pašreizējā lietotāja procesiem"
 #: src/modes/journald/journaldConfigurationWidget.ui:41
 #, kde-format
 msgid "Display log entries of system services and the kernel"
-msgstr "Parādīt žurnāla ierakstus no sistēmas servisiem un kodola"
+msgstr "Parādīt žurnāla ierakstus no sistēmas pakalpojumiem un kodola"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBoxRemoteJournals)
 #: src/modes/journald/journaldConfigurationWidget.ui:52
@@ -3301,10 +3301,10 @@ msgid ""
 "log if you want to know why you do not have 3D accelerations or why your "
 "input device is not recognized."
 msgstr ""
-"Aktīvajā cilnē parāda „X.org“ žurnālu. „X.org“ ir serviss, kas ekrānā zīmē "
-"darbvirsmu un pārvalda grafikas aparatūru. Apskatiet šo žurnālu, ja vēlaties "
-"zināt, kāpēc jums nav 3D paātrinājuma vai kāpēc sistēma neatpazīst ievades "
-"ierīci."
+"Aktīvajā cilnē parāda „X.org“ žurnālu. „X.org“ ir pakalpojums, kas ekrānā "
+"zīmē darbvirsmu un pārvalda grafikas aparatūru. Apskatiet šo žurnālu, ja "
+"vēlaties zināt, kāpēc jums nav 3D paātrinājuma vai kāpēc sistēma neatpazīst "
+"ievades ierīci."
 
 #: src/modes/xsession/xsessionAnalyzer.cpp:20
 #, kde-format
