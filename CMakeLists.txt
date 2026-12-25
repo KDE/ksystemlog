@@ -113,7 +113,6 @@ add_subdirectory(src)
 
 add_subdirectory(autotests)
 
-find_package(KF6I18n CONFIG REQUIRED)
 if (KF6DocTools_FOUND)
     kdoctools_install(po)
     add_subdirectory(doc)
