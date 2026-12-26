@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: ksystemlog\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-21 01:14+0000\n"
-"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -152,7 +152,7 @@ msgstr "Žurnāla rindas informācija"
 msgid ""
 "This dialog displays detailed information about the currently selected log "
 "line."
-msgstr "Šis lodziņš rāda sīkāku informāciju par atlasīto žurnāla rindu."
+msgstr "Šis dialoglodziņš rāda sīkāku informāciju par atlasīto žurnāla rindu."
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_3)
 #. i18n: ectx: property (text), widget (KTextEdit, message)
@@ -361,7 +361,7 @@ msgstr ""
 #: src/generalConfigurationWidgetBase.ui:102
 #, kde-format
 msgid "Remove &duplicate log lines (may be slower)"
-msgstr "Izņemt &atkārtotās žurnāla rindas (var būt lēnāk)"
+msgstr "Noņemt &atkārtotās žurnāla rindas (var būt lēnāk)"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
 #. i18n: ectx: property (title), widget (QGroupBox, optionsGroupbox)
@@ -374,7 +374,7 @@ msgstr "Opcijas"
 #: src/generalConfigurationWidgetBase.ui:118
 #, kde-format
 msgid "Remove process identifier from process name."
-msgstr "No procesa nosaukuma izņemt procesa identifikatoru."
+msgstr "No procesa nosaukuma noņemt procesa identifikatoru."
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, deleteProcessId)
 #: src/generalConfigurationWidgetBase.ui:121
@@ -385,7 +385,7 @@ msgid ""
 "such as <i>cron<b>[3433]</b></i>. If this option is activated, the bold part "
 "will be removed."
 msgstr ""
-"Atlasiet šo opciju, ja vēlaties izņemt procesa identifikatoru no procesa "
+"Atlasiet šo opciju, ja vēlaties noņemt procesa identifikatoru no procesa "
 "nosaukuma. Piemēram, <b>Process</b> kolonna var saturēt, piemēram, šādu "
 "tekstu: <i>cron<b>[3433]</b></i>. Ieslēdzot šo opciju, treknrakstā parādītā "
 "daļa netiks rādīta."
@@ -394,7 +394,7 @@ msgstr ""
 #: src/generalConfigurationWidgetBase.ui:124
 #, kde-format
 msgid "Remove &identifier from process name"
-msgstr "No procesa nosaukuma izņemt &identifikatoru"
+msgstr "No procesa nosaukuma noņemt &identifikatoru"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, colorizeLogLines)
 #: src/generalConfigurationWidgetBase.ui:131
@@ -810,7 +810,7 @@ msgstr[2] "%1 žurnāla rindu saglabāts datnē „%2“."
 #: src/lib/logViewExport.cpp:244
 #, kde-format
 msgid "Unable to save file '%1': Permission Denied."
-msgstr "Neizdevās saglabāt datni „%1“: pieeja ir liegta."
+msgstr "Neizdevās saglabāt datni „%1“: atļauja liegta."
 
 #: src/lib/logViewExport.cpp:245
 #, kde-format
@@ -1544,7 +1544,7 @@ msgstr ""
 #: src/mainWindow.cpp:672
 #, kde-format
 msgid "&Details"
-msgstr "&Informācija"
+msgstr "&Sīkāka informācija"
 
 #: src/mainWindow.cpp:674
 #, kde-format
@@ -1598,7 +1598,7 @@ msgid ""
 "log each time it is refreshed."
 msgstr ""
 "Vai ritināt uz jaunajām rindām, kad izmainās žurnāls. Atzīmējiet šo, ja "
-"vēlaties, lai programma automātiski ritinātu līdz žurnāla beigām ikreiz, kad "
+"vēlaties, lai lietotne automātiski ritinātu līdz žurnāla beigām ikreiz, kad "
 "tas tiek atsvaidzināts."
 
 #: src/mainWindow.cpp:753
@@ -1895,8 +1895,8 @@ msgid ""
 "tried to crack your system."
 msgstr ""
 "Aktīvajā cilnē parāda autentificēšanas žurnālu. Šajā žurnālā tiek "
-"pierakstītas visas lietotāju pieteikšanās sistēmā. Tas var palīdzēt noteikt, "
-"vai kāds nav mēģinājis sistēmā ielauzties."
+"pierakstītas visas lietotāju pierakstīšanās sistēmā. Tas var palīdzēt "
+"noteikt, vai kāds nav mēģinājis sistēmā ielauzties."
 
 #: src/modes/base/fileList.cpp:33
 #, kde-format
@@ -3360,7 +3360,7 @@ msgstr "Ž&urnāla datne:"
 #: src/modes/xsession/xsessionConfigurationWidgetBase.ui:53
 #, kde-format
 msgid "Check this option to remove Xorg errors"
-msgstr "Atzīmējiet šo opciju, lai izņemtu „Xorg“ kļūdas"
+msgstr "Atzīmējiet šo opciju, lai noņemtu „Xorg“ kļūdas"
 
 #. i18n: ectx: property (text), widget (QCheckBox, ignoreXorgErrors)
 #: src/modes/xsession/xsessionConfigurationWidgetBase.ui:56
